@@ -34,7 +34,7 @@ You can also set the key via the `PRUNERR_API_KEY` environment variable if you w
 | POST | `/api/library/:id/mark-deletion` | Queue an item for deletion. Body: `{ gracePeriodDays?, deletionAction?, resetOverseerr? }` |
 | POST | `/api/library/bulk/mark-deletion` | Queue multiple items. Body: `{ ids: number[], gracePeriodDays?, deletionAction?, resetOverseerr? }` |
 | POST | `/api/library/:id/protect` | Protect an item |
-| POST | `/api/library/:id/unprotect` | Remove protection |
+| DELETE | `/api/library/:id/protect` | Remove protection |
 | POST | `/api/library/sync` | Trigger a library scan |
 
 ### Rules
